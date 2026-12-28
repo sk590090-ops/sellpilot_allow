@@ -1,5 +1,5 @@
-#sig v8XP2rYN1PM5K02c4OWmU6EvF8IzSrfiC-wZPrz-Qi8gzNKvE2Y5z3vmF7ZcubCuwHDqXOo_X8iH-uIzbQQ7BA==
+#sig ldUJsJ5ibfaprvs_W_elOlJF3Nz1OMOI-o_YraDXvl55npD2XRBbZVTuok7R7jaGQAKmevMNGnM8Pr_hb_TqDg==
 # SellPilot 허용 목록 — admin.py 로만 고칠 것 (서명됨)
 7b95460b0c85d326  BASIC  2026-12-29  시험
 @tier BASIC auto=1 max=2000
-@off auto cp
+@off auto
