@@ -1,3 +1,3 @@
-#sig DqKYVz3kFcV63wcxNjIeDfcj0AMrtBiudi56l35Kwd_y5YtXCguyswkjJIBVmNSYD6CrwM_aX1QVb_XLQQZjAA==
+#sig 2spdPGo7Bze1fK39M-9tP4uBFxBI5CC8b82mjYnsHWE3IO893IDfnoPxDR6i9_9OMwxtEpZj0DVxkCtoJK1rDw==
 # SellPilot 허용 목록 — admin.py 로만 고칠 것 (서명됨)
-7b95460b0c85d326  TRIAL  2027-01-11  시험
+7b95460b0c85d326  BASIC  2027-02-10  시험
