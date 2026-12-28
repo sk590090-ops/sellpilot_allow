@@ -1,5 +1,4 @@
-#sig 4j6OoLlf3_mzG_kirUTopeuCLFsM2HQeUF1ikfLvoxF1P0ErrHd2f8zoz5ke64pz3QWQKBgZRwddA0V8_DHiAQ==
+#sig MlGGKXBJt_yjMkpYSr3TK1KOw7Yz2F5ja7-CTrIecaKxM-HFr0OL1VEzE4EwINYj_xAZVW_ivzHmSoimLL7dDA==
 # SellPilot 허용 목록 — admin.py 로만 고칠 것 (서명됨)
 7b95460b0c85d326  PRO  2027-02-10  시험PC
-@notice 관리화면 시험 공지입니다
 @off cp
