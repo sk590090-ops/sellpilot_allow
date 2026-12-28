@@ -1,2 +1,1 @@
 # SellPilot 허용 목록 — admin.py 로만 고칠 것
-7b95460b0c85d326  시험
