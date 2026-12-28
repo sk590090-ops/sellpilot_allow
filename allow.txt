@@ -1,3 +1,2 @@
-#sig z3Q5D18QbAbH6VhntZ9Tb__U4MmlbjCr3JS6My4h8O_Vg7BSEVwNx0fexfjKCq7ya7tIBZaTY0dpotPDldQeBw==
+#sig KqNe0CQak-fHaasF77dgvE3IowQMsBpuDfufYSifn10U7jjAZDih36MQEtDK_oiFY4uud9HJKcGm0YBSuo_NCw==
 # SellPilot 허용 목록 — admin.py 로만 고칠 것 (서명됨)
-7b95460b0c85d326  PRO  2027-02-10  시험PC
